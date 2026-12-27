@@ -1,0 +1,43 @@
+# Visual Studio and local settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+*.DotSettings.user
+*.pubxml
+*.pubxml.user
+.env
+.env.*
+
+# Build, packaging and test output
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+AppPackages/
+*.apk
+*.aab
+*.ipa
+*.msix*
+*.appx*
+!Package.appxmanifest
+*.log
+*.bak
+*.tmp
+*.binlog
+
+# Expense data and signing material
+expenses.json*
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.snk
+*.pem
+*.mobileprovision
+
+.DS_Store
+Thumbs.db

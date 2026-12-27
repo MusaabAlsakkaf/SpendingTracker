@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SpendingTracker.AddExpensePage"
+    BackgroundColor="#F6F6FF"
+    Title="Add Expense">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="25">
+
+            <Label Text="Add New Expense"
+                   FontSize="28"
+                   TextColor="#4027B8"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Border Stroke="#DDDDDD"
+                    StrokeThickness="1"
+                    BackgroundColor="White"
+                    Padding="20"
+                    StrokeShape="RoundRectangle 15">
+
+                <VerticalStackLayout Spacing="20">
+
+                    <VerticalStackLayout>
+                        <Label Text="Amount (RM)"
+                               TextColor="#333"
+                               FontSize="18" />
+                        <Entry x:Name="AmountEntry"
+                               Placeholder="Enter amount"
+                               Keyboard="Numeric"
+                               TextColor="#222"
+                               PlaceholderColor="#666"
+                               BackgroundColor="#F1F1F1"
+                               HeightRequest="45" />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout>
+                        <Label Text="Category"
+                               TextColor="#333"
+                               FontSize="18" />
+                        <Picker x:Name="CategoryPicker"
+                                Title="Select Category"
+                                TitleColor="#666"
+                                TextColor="#222"
+                                BackgroundColor="#F1F1F1"
+                                HeightRequest="45">
+                            <Picker.Items>
+                                <x:String>Food</x:String>
+                                <x:String>Transport</x:String>
+                                <x:String>Bills</x:String>
+                                <x:String>Study</x:String>
+                                <x:String>Leisure</x:String>
+                            </Picker.Items>
+                        </Picker>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout>
+                        <Label Text="Date"
+                               TextColor="#333"
+                               FontSize="18" />
+                        <DatePicker x:Name="DatePick"
+                                    TextColor="#222"
+                                    BackgroundColor="#F1F1F1"
+                                    HeightRequest="45" />
+                    </VerticalStackLayout>
+
+                </VerticalStackLayout>
+            </Border>
+
+            <Button x:Name="SaveButton"
+                    Text="Save Expense"
+                    Clicked="SaveClicked"
+                    BackgroundColor="#4027B8"
+                    TextColor="White"
+                    CornerRadius="10"
+                    HeightRequest="50" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,81 @@
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SpendingTracker.AboutPage"
+    BackgroundColor="#F6F6FF">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="25">
+
+            <Image
+                Source="splash.png"
+                HeightRequest="140"
+                WidthRequest="140"
+                HorizontalOptions="Center"
+                VerticalOptions="Center"
+                Aspect="AspectFit" />
+
+            <Label
+                Text="About Spending Tracker"
+                FontSize="26"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="#372ADF" />
+
+            <Border
+                BackgroundColor="White"
+                StrokeShape="RoundRectangle 20"
+                StrokeThickness="0"
+                Padding="20">
+                <Border.Shadow>
+                    <Shadow Brush="Black" Opacity="0.15" Radius="10" Offset="0,3" />
+                </Border.Shadow>
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label
+                        Text="Record daily expenses in Malaysian ringgit (RM)."
+                        FontSize="18"
+                        TextColor="#444" />
+
+                    <Label
+                        Text="What you can do"
+                        FontSize="18"
+                        FontAttributes="Bold"
+                        TextColor="#372ADF" />
+
+                    <Label
+                        Text="• Add your daily expenses"
+                        FontSize="16"
+                        TextColor="#555" />
+
+                    <Label
+                        Text="• View your expenses and total"
+                        FontSize="16"
+                        TextColor="#555" />
+
+                    <Label
+                        Text="• Delete individual expenses"
+                        FontSize="16"
+                        TextColor="#555" />
+
+                    <Label
+                        Text="• Keep your expenses on this device"
+                        FontSize="16"
+                        TextColor="#555" />
+
+                </VerticalStackLayout>
+            </Border>
+
+            <Label
+                Text="Individual university project"
+                FontSize="14"
+                HorizontalOptions="Center"
+                TextColor="#666" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

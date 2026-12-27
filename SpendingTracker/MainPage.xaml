@@ -1,0 +1,73 @@
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SpendingTracker.MainPage"
+    NavigationPage.HasNavigationBar="False"
+    BackgroundColor="#F7F7FC">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="25">
+
+            <Grid ColumnDefinitions="Auto,*" Padding="0,30,0,10">
+                <Image
+                    Source="splash.png"
+                    HeightRequest="55"
+                    WidthRequest="55"
+                    VerticalOptions="Center"
+                    Margin="0,0,10,0" />
+
+                <Label
+                    Grid.Column="1"
+                    Text="Spending Tracker"
+                    FontSize="32"
+                    FontAttributes="Bold"
+                    TextColor="#4A33E5"
+                    VerticalOptions="Center" />
+            </Grid>
+
+            <Label
+                Text="Track your daily spending in RM"
+                FontSize="16"
+                TextColor="#666"
+                HorizontalOptions="Center" />
+
+            <VerticalStackLayout x:Name="StorageWarning" IsVisible="False" Spacing="12">
+                <Label Text="Your saved expenses could not be read. Editing is paused to protect your file."
+                       TextColor="#8C2626" />
+                <Button Text="Try again" Clicked="RetryClicked" />
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="18" Padding="0,20,0,0">
+
+                <Button
+                    x:Name="AddButton"
+                    Text="Add Expense"
+                    TextColor="White"
+                    BackgroundColor="#4A33E5"
+                    CornerRadius="12"
+                    FontAttributes="Bold"
+                    HeightRequest="55"
+                    Clicked="OnAddExpenseClicked" />
+
+                <Button
+                    x:Name="SummaryButton"
+                    Text="View Summary"
+                    TextColor="White"
+                    BackgroundColor="#7D5CFF"
+                    CornerRadius="12"
+                    HeightRequest="55"
+                    Clicked="OnViewSummaryClicked" />
+
+                <Button
+                    Text="About"
+                    TextColor="#4A33E5"
+                    BackgroundColor="#E7E3FF"
+                    CornerRadius="12"
+                    HeightRequest="55"
+                    Clicked="OnAboutClicked" />
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
